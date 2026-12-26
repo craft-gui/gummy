@@ -97,7 +97,7 @@ struct NodeData {
     pub(crate) style: Style,
 
     /// The always unrounded results of the layout computation. We must store this separately from the rounded
-    /// layout to avoid errors from rounding already-rounded values. See <https://github.com/DioxusLabs/gummy/issues/501>.
+    /// layout to avoid errors from rounding already-rounded values. See <https://github.com/DioxusLabs/taffy/issues/501>.
     pub(crate) unrounded_layout: Layout,
 
     /// True if the layout is new
@@ -1320,7 +1320,7 @@ mod tests {
         }
     }
 
-    // Related to: https://github.com/DioxusLabs/gummy/issues/510
+    // Related to: https://github.com/DioxusLabs/taffy/issues/510
     #[test]
     fn remove_child_updates_parents() {
         let mut gummy: GummyTree<()> = GummyTree::new();

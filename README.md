@@ -1,6 +1,6 @@
 # Gummy
 
-[![GitHub CI](https://github.com/RetGui/gummy/actions/workflows/ci.yml/badge.svg)](https://github.com/RetGui/gummy/actions/workflows/ci.yml)
+[![GitHub CI](https://github.com/craft-gui/gummy/actions/workflows/ci.yml/badge.svg)](https://github.com/craft-gui/gummy/actions/workflows/ci.yml)
 [![crates.io](https://img.shields.io/crates/v/gummy.svg)](https://crates.io/crates/gummy)
 [![docs.rs](https://img.shields.io/docsrs/gummy)](https://docs.rs/gummy)
 ![Crates.io MSRV](https://img.shields.io/crates/msrv/gummy)

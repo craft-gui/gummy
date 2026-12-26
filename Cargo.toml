@@ -1,6 +1,6 @@
 [package]
 name = "gummy"
-version = "0.12.1"
+version = "0.13.1"
 authors = [
     "Alice Cecile <alice.i.cecile@gmail.com>",
     "Johnathan Kelley <jkelleyrtp@gmail.com>",
@@ -8,9 +8,9 @@ authors = [
 ]
 edition = "2024"
 rust-version = "1.97"
-include = ["src/**/*", "examples/**/*", "Cargo.toml", "README.md"]
-description = "A flexible UI layout library "
-repository = "https://github.com/RetGui/gummy"
+include = ["src/**/*", "examples/**/*", "Cargo.toml", "README.md", "LICENSE.md"]
+description = "A flexible UI layout library"
+repository = "https://github.com/craft-gui/gummy"
 keywords = ["cross-platform", "layout", "flexbox", "css-grid", "grid"]
 categories = ["gui"]
 license = "MIT"

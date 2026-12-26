@@ -7,7 +7,7 @@ authors = [
 ]
 edition = "2021"
 description = "Benchmarks for the gummy crate"
-repository = "https://github.com/RetGui/gummy"
+repository = "https://github.com/craft-gui/gummy"
 keywords = ["cross-platform", "layout", "benchmarks"]
 categories = ["gui", "benchmarks"]
 license = "MIT"

@@ -1,12 +1,9 @@
 //! The abstractions that make up the core of Gummy's low-level API
 //!
-//! ## Examples
+//! ## Example
 //!
-//! The following examples demonstrate end-to-end implementation of Gummy's traits and usage of the low-level compute APIs:
-//!
-//!   - [custom_tree_vec](https://github.com/RetGui/gummy/blob/main/examples/custom_tree_vec.rs) which implements a custom Gummy tree using a `Vec` as an arena with NodeId's being index's into the Vec.
-//!   - [custom_tree_owned_partial](https://github.com/RetGui/gummy/blob/main/examples/custom_tree_owned_partial.rs) which implements a custom Gummy tree using directly owned children with NodeId's being index's into vec on parent node.
-//!   - [custom_tree_owned_unsafe](https://github.com/RetGui/gummy/blob/main/examples/custom_tree_owned_unsafe.rs) which implements a custom Gummy tree using directly owned children with NodeId's being pointers.
+//! See [the GummyTree implementation](https://github.com/craft-gui/gummy/blob/main/src/tree/gummy_tree.rs)
+//! for an example of implementing the tree traits and dispatching layout algorithms.
 //!
 //! ## Overview
 //!
